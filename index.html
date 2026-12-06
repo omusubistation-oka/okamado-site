@@ -1,26 +1,313 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>okamado.com</title>
-  <style>
-    body {
-      font-family: system-ui, -apple-system, sans-serif;
-      max-width: 720px;
-      margin: 4rem auto;
-      padding: 0 1.5rem;
-      line-height: 1.7;
-      color: #222;
-    }
-    h1 {
-      font-size: 1.8rem;
-      margin-bottom: 0.5rem;
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>火間土（かまど）OKAMADO｜丹波の古民家からなる、開かれた地域のハブ</title>
+<meta name="description" content="兵庫県丹波市の古民家「火間土（かまど）」。人が火を囲み、風を通す「岡の窓（オカマド）」。食と語らい、からだの癒しどころ、庭と暮らしの土台、私設文庫「のみみずぶんこ」——食・身体・暮らし・本がゆるやかに交差する余白の場です。" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="火間土 OKAMADO" />
+<meta property="og:title" content="火間土（かまど）OKAMADO｜人が火を囲み、風を通す「岡の窓」" />
+<meta property="og:description" content="丹波の古民家と庭からなる、開かれた地域のハブ。食・身体・暮らし・本がゆるやかに交差する余白をつくっています。" />
+<meta property="og:url" content="https://okamado.com/" />
+<meta name="twitter:card" content="summary" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "火間土",
+  "alternateName": "OKAMADO",
+  "url": "https://okamado.com/",
+  "description": "兵庫県丹波市の古民家と庭からなる、開かれた地域のハブ。食と語らい、からだの癒しどころ（ボディワーク）、私設文庫「のみみずぶんこ」などの実践の場。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "兵庫県",
+    "addressLocality": "丹波市",
+    "addressCountry": "JP"
+  },
+  "email": "okaborn@okamado.com"
+}
+</script>
+<style>
+  :root {
+    --paper: #f7f2e7;
+    --paper-deep: #efe6d3;
+    --ink: #2e2a24;
+    --ink-soft: #5c554a;
+    --fire: #c1440e;
+    --space: #4f772d;
+    --earth: #9a6a2f;
+    --water: #31572c;
+    --water-blue: #2f6690;
+    --line: #ddd2bd;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.9;
+  }
+  a { color: inherit; }
+
+  /* ---------- header ---------- */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(247, 242, 231, 0.95);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(4px);
+  }
+  .header-inner {
+    max-width: 1080px; margin: 0 auto; padding: 0.7rem 1.25rem;
+    display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+  }
+  .logo { display: flex; align-items: baseline; gap: 0.6rem; text-decoration: none; }
+  .logo .logo-mark {
+    font-size: 1.5rem; letter-spacing: 0.12em; font-weight: 700;
+  }
+  .logo .logo-mark .flame { color: var(--fire); }
+  .logo .logo-sub { font-size: 0.68rem; letter-spacing: 0.35em; color: var(--ink-soft); }
+  nav { margin-left: auto; display: flex; gap: 1.4rem; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; font-size: 0.85rem; letter-spacing: 0.08em; color: var(--ink-soft);
+  }
+  nav a:hover { color: var(--fire); }
+  .btn-contact {
+    background: var(--fire); color: #fff; text-decoration: none;
+    padding: 0.45rem 1.1rem; border-radius: 999px; font-size: 0.85rem; letter-spacing: 0.08em;
+  }
+  .btn-contact:hover { opacity: 0.88; }
+
+  /* ---------- hero ---------- */
+  .hero {
+    background:
+      radial-gradient(ellipse 80% 55% at 50% 0%, rgba(193, 68, 14, 0.14), transparent 60%),
+      linear-gradient(180deg, #f3ead6 0%, var(--paper) 78%);
+    text-align: center;
+    padding: 5.2rem 1.5rem 4.2rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero .hero-photo-note { font-size: 0.75rem; color: var(--ink-soft); letter-spacing: 0.2em; }
+  .hero h1 {
+    font-size: clamp(3.2rem, 10vw, 5.6rem);
+    letter-spacing: 0.18em; font-weight: 700; line-height: 1.15; margin-top: 0.6rem;
+  }
+  .hero .reading { font-size: 1.05rem; letter-spacing: 0.55em; color: var(--ink-soft); margin-top: 0.4rem; }
+  .hero .tagline {
+    margin-top: 1.8rem; font-size: clamp(1.05rem, 3vw, 1.4rem); letter-spacing: 0.06em;
+  }
+  .hero .tagline strong { color: var(--fire); font-weight: 700; }
+  .hero .intro {
+    max-width: 640px; margin: 1.6rem auto 0; color: var(--ink-soft); font-size: 0.98rem; text-align: left;
+  }
+
+  /* ---------- sections ---------- */
+  section { max-width: 1080px; margin: 0 auto; padding: 4rem 1.25rem 1rem; }
+  .section-title {
+    text-align: center; font-size: 1.45rem; letter-spacing: 0.14em; margin-bottom: 0.4rem;
+  }
+  .section-title::before, .section-title::after {
+    content: ""; display: inline-block; width: 52px; height: 2px;
+    background: linear-gradient(90deg, transparent, #d9a05b);
+    vertical-align: middle; margin: 0 0.9rem;
+  }
+  .section-title::after { background: linear-gradient(90deg, #d9a05b, transparent); }
+  .section-lead { text-align: center; color: var(--ink-soft); font-size: 0.92rem; margin-bottom: 2.2rem; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 1.4rem; }
+  .card {
+    background: #fffdf8; border: 1px solid var(--line); border-radius: 10px;
+    overflow: hidden; display: flex; flex-direction: column;
+  }
+  .card .card-visual {
+    height: 128px; display: flex; align-items: center; justify-content: center;
+    font-size: 3.4rem; color: #fff; letter-spacing: 0.1em;
+    /* 写真が用意できたら、このブロックを <img> に差し替える */
+  }
+  .v-fire  { background: linear-gradient(135deg, #a9320a, #e07b39); }
+  .v-space { background: linear-gradient(135deg, #557c2e, #90a955); }
+  .v-earth { background: linear-gradient(135deg, #7c5220, #bc8a4a); }
+  .v-water { background: linear-gradient(135deg, #1d4e68, #3e7ca6); }
+  .v-nurse { background: linear-gradient(135deg, #606c38, #97a05a); }
+  .v-bon   { background: linear-gradient(135deg, #6b4f2a, #a97e46); }
+  .v-surf  { background: linear-gradient(135deg, #155e75, #38a3b4); }
+  .v-house { background: linear-gradient(135deg, #5b4a2f, #8a6f47); }
+  .card .card-body { padding: 1.1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: 0.45rem; flex: 1; }
+  .card h3 { font-size: 1.08rem; letter-spacing: 0.05em; }
+  .card h3 .kana { font-size: 0.8rem; color: var(--ink-soft); letter-spacing: 0.1em; margin-left: 0.35rem; }
+  .card p { font-size: 0.88rem; color: var(--ink-soft); flex: 1; }
+  .card .more {
+    align-self: flex-start; font-size: 0.8rem; text-decoration: none;
+    border: 1px solid var(--line); border-radius: 999px; padding: 0.25rem 0.9rem; color: var(--ink-soft);
+  }
+  .card .more:hover { border-color: var(--fire); color: var(--fire); }
+  .badge {
+    display: inline-block; font-size: 0.72rem; letter-spacing: 0.15em; color: #fff;
+    border-radius: 4px; padding: 0.08rem 0.55rem; margin-bottom: 0.2rem; align-self: flex-start;
+  }
+  .b-nurse { background: #606c38; } .b-bon { background: #9a6a2f; }
+  .b-surf { background: #2f6690; } .b-house { background: #6c5849; }
+
+  /* ---------- access ---------- */
+  .access-box {
+    background: var(--paper-deep); border: 1px solid var(--line); border-radius: 10px;
+    padding: 2rem 2.2rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.6rem;
+  }
+  .access-box h3 { font-size: 1rem; letter-spacing: 0.1em; margin-bottom: 0.4rem; }
+  .access-box p { font-size: 0.92rem; color: var(--ink-soft); }
+  .access-box a { color: var(--fire); }
+
+  footer {
+    margin-top: 4.5rem; border-top: 1px solid var(--line);
+    background: linear-gradient(180deg, var(--paper) 0%, #e9dfc9 100%);
+    padding: 3rem 1.25rem 2.4rem; text-align: center;
+  }
+  footer .closing { font-size: 1.25rem; letter-spacing: 0.14em; }
+  footer .closing small { display: block; font-size: 0.95rem; margin-top: 0.3rem; letter-spacing: 0.1em; }
+  footer .copyright { margin-top: 1.8rem; font-size: 0.75rem; color: var(--ink-soft); letter-spacing: 0.1em; }
+
+  @media (max-width: 640px) {
+    nav { display: none; }
+    .hero { padding-top: 3.4rem; }
+  }
+</style>
 </head>
 <body>
-  <h1>okamado.com</h1>
-  <p>準備中・テスト表示。</p>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark"><span class="flame">火</span>間土</span>
+      <span class="logo-sub">OKAMADO</span>
+    </a>
+    <nav>
+      <a href="#top">ホーム</a>
+      <a href="#about">火間土について</a>
+      <a href="#elements">4つの要素</a>
+      <a href="#practices">4つの実践</a>
+      <a href="#access">アクセス・連絡</a>
+    </nav>
+    <a class="btn-contact" href="mailto:okaborn@okamado.com">お問い合わせ</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <p class="hero-photo-note">丹波・古民家と庭の場</p>
+  <h1>火間土</h1>
+  <p class="reading">か ま ど</p>
+  <p class="tagline">人が火を囲み、風を通す<strong>「岡の窓（オカマド）」</strong>。</p>
+  <p class="intro" id="about">
+    丹波の古民家と庭からなる、開かれた地域のハブ。
+    4つの建物と広い庭のなかに、食・身体・暮らし・本が
+    ゆるやかに交差する余白をつくっています。
+    制度や枠組みの手前にある、人の暮らしそのものに触れる場です。
+  </p>
+</div>
+
+<section id="elements">
+  <h2 class="section-title">場を構成する四つの要素</h2>
+  <p class="section-lead">「火間土」の名に、水を添えて。</p>
+  <div class="cards">
+
+    <article class="card">
+      <div class="card-visual v-fire">火</div>
+      <div class="card-body">
+        <h3>火<span class="kana">食と語らい</span></h3>
+        <p>古民家の竈（かまど）のように人が集まり、温かいご飯や飲み物を囲む台所と集いの空間。</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-visual v-space">間</div>
+      <div class="card-body">
+        <h3>間<span class="kana">からだの癒しどころ</span></h3>
+        <p>制度や枠にとらわれず、重力と筋膜のつながりから身体を緩める揉みほぐし・ボディワークの場。</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-visual v-earth">土</div>
+      <div class="card-body">
+        <h3>土<span class="kana">庭と暮らしの土台</span></h3>
+        <p>丹波の大地に根ざした広い庭と、地域に開かれた訪問看護ステーションの拠点。</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-visual v-water">水</div>
+      <div class="card-body">
+        <h3>水<span class="kana">のみみず文庫</span></h3>
+        <p>言葉や物語が静かに染み渡る私設図書館。本を媒介に世代を超えて人が交わる空間。</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="practices">
+  <h2 class="section-title">カマドにつながる実践と表現</h2>
+  <p class="section-lead">場から生まれる、四つの営み。</p>
+  <div class="cards">
+
+    <article class="card">
+      <div class="card-visual v-nurse">癒</div>
+      <div class="card-body">
+        <span class="badge b-nurse">オカナース</span>
+        <p>制度内の枠組みを超えた自費ケア・身体操作の探求。臨床の現場記録は「おむすび訪問看護ステーション」にて公開しています。</p>
+        <a class="more" href="https://omusubistation.com/" target="_blank" rel="noopener">詳しく見る</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-visual v-bon">本</div>
+      <div class="card-body">
+        <span class="badge b-bon">オカボン</span>
+        <p>言葉と物語を編む執筆・出版活動。著書に関するお問い合わせやご連絡も、こちらから受け付けています。</p>
+        <a class="more" href="mailto:okaborn@okamado.com">連絡する</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-visual v-surf">波</div>
+      <div class="card-body">
+        <span class="badge b-surf">オカサーファー</span>
+        <p>陸（おか）ではなく実際に海へ出て波に乗る遊びとバランス感覚。自然のリズムと身体の対話。</p>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-visual v-house">家</div>
+      <div class="card-body">
+        <span class="badge b-house">オカハウス</span>
+        <p>山の拠点から始まったオフグリッド＆DIYの空間づくり。ゼロから自分の手で場を組み上げる実験場。</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="access">
+  <h2 class="section-title">アクセス・連絡</h2>
+  <p class="section-lead">訪ねる前に、まず一報を。</p>
+  <div class="access-box">
+    <div>
+      <h3>場所</h3>
+      <p>兵庫県丹波市山南町井原392（火間土）<br />
+      のみみず文庫・からだの癒しどころ・おむすび訪問看護ステーションの拠点</p>
+    </div>
+    <div>
+      <h3>お問い合わせ</h3>
+      <p>オカボン・各種活動・取材等のご連絡窓口<br />
+      <a href="mailto:okaborn@okamado.com">okaborn@okamado.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="closing">岡の窓から、<small>人と地域の未来をつなぐ</small></p>
+  <p class="copyright">© 火間土 OKAMADO</p>
+</footer>
+
 </body>
 </html>
