@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>揉みほぐしの予約｜火間土 OKAMADO</title>
+<meta name="description" content="からだの癒し処（火間土）の揉みほぐし・ボディワークの予約。1日1組限定、空き枠から希望を選んで申し込めます。">
+<style>
+body { margin:0; background:#faf7f2; color:#2b2620; font-family:"Hiragino Mincho ProN","Yu Mincho",serif;}
+.wrap { max-width:760px; margin:0 auto; padding:2rem 1.2rem 5rem;}
+.back { font-family:sans-serif; font-size:.85rem;}
+.back a { color:#8a5a2b;}
+h1 { text-align:center; font-size:1.5rem; letter-spacing:.15em; margin:1.5rem 0.6rem;}
+.lead { text-align:center; line-height:2.0; margin:0 0 2.5rem;}
+.note { line-height:1.9; margin:0 0 2.5rem;}
+form { font-family:sans-serif;}
+fieldset { border:1px solid #d8cfc0; border-radius:6px; margin:0 0 1.5rem; padding:1rem 1.2rem 1.2rem;}
+legend { font-size:.95rem; padding:0.4em;}
+.slot { display:block; padding:.55rem.6rem; border-radius:4px; cursor:pointer;}
+.slot:hover { background:#f1e9da;}
+label.f { display:block; font-size:.9rem; margin:0 0.4rem;}
+input[type="text"], input[type="email"], textarea { width:100%; box-sizing:border-box; font-size:1rem; padding:.6rem; border:1px solid #c9bda6; border-radius:4px; background:#fff; margin:0 0 1.2rem;}
+textarea { min-height:6rem;}
+button { display:block; width:100%; font-size:1.05rem; padding:.9rem; background:#4f772d; color:#fff; border:0; border-radius:6px; cursor:pointer; letter-spacing:.1em;}
+button:hover { opacity:.9;}
+.small { font-size:.85rem; color:#5c554a; line-height:1.8;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="back"><a href="index.html">← 火間土トップへ戻る</a></p>
+<h1>揉みほぐしの予約</h1>
+<p class="lead">からだの癒し処の揉みほぐし・ボディワーク。<br>1日1組限定でお受けしています。</p>
+<p class="note">料金は1時間10,000円が目安です（施術は1時間では終わらないため、1日1組限定にしています）。場所は火間土（丹波市山南町井原）。現在は、知り合いの方のみお受けしています。下の空き枠から希望を選んでお申し込みください。確定は、こちらからの返信をもってお知らせします。</p>
+<form action="https://formsubmit.co/okaborn@okamado.com" method="POST">
+<input type="hidden" name="_subject" value="ホームページから申し込みが届きました">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_autoresponse" value="お申し込みありがとうございます。からだの癒し処です。内容を確認のうえ、確定のご連絡を改めてお送りします。">
+<fieldset>
+<legend>希望の枠</legend>
+<label class="slot"><input type="radio" name="希望枠" value="12月11日（金）19:00〜22:00" required> 12月11日（金）19:00〜22:00</label>
+<label class="slot"><input type="radio" name="希望枠" value="12月20日（日）19:00〜22:30"> 12月20日（日）19:00〜22:30</label>
+</fieldset>
+<label class="f" for="name">お名前</label>
+<input type="text" id="name" name="お名前" required>
+<label class="f" for="email">メールアドレス（返信先）</label>
+<input type="email" id="email" name="email" required>
+<label class="f" for="contact">連絡先（電話番号など、任意）</label>
+<input type="text" id="contact" name="連絡先">
+<label class="f" for="msg">ひとこと（身体の様子など、任意）</label>
+<textarea id="msg" name="ひとこと"></textarea>
+<button type="submit">この内容で申し込む</button>
+<p class="small">送信すると、確認メールが自動で届きます。確定のご連絡は改めてお送りしますので、それまでは仮受付です。</p>
+</form>
+</div>
+</body>
+</html>
